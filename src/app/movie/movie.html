@@ -1,0 +1,17 @@
+<div *ngIf="movie" style="border:1px solid #ccc; padding:15px; margin:15px;">
+  <h2>{{ movie.title }}</h2>
+  <p><strong>ID:</strong> {{ movie.id }}</p>
+  <p><strong>Año:</strong> {{ movie.year }}</p>
+  <p><strong>Sinopsis:</strong> {{ movie.synopsis }}</p>
+  <p><strong>Portada:</strong> {{ movie.cover }}</p>
+
+  <a routerLink="/movies">Volver al catálogo</a>
+  <br><br>
+
+ <button>Editar</button>
+
+ <button
+  onclick="return confirm('¿Deseas eliminar esta película?')">
+  Eliminar
+ </button>
+</div>
